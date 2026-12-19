@@ -20,4 +20,4 @@ TON/EVM and Solana — escrow and token logic, wallet integrations.
 TypeScript, Python, PHP, Go, Rust. Telegram Mini Apps and bots.
 C++ and Ghidra when the work goes low-level.
 
-Ondo, Nigeria
+Lagos, Nigeria
